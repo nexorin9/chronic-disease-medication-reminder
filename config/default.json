@@ -1,0 +1,90 @@
+{
+  "detection": {
+    "timeWindowDays": 30,
+    "atcMatchLevel": 4,
+    "includeLowRisk": true,
+    "highRiskThreshold": 3,
+    "mediumRiskThreshold": 2
+  },
+  "output": {
+    "defaultFormat": "pdf",
+    "outputDir": "output",
+    "fileNamePattern": "reminder-{patientId}-{date}",
+    "dateFormat": "YYYY-MM-DD",
+    "pdf": {
+      "margin": 50,
+      "titleFontSize": 18,
+      "bodyFontSize": 12,
+      "smallFontSize": 10,
+      "lineHeight": 1.5,
+      "showPageNumber": true,
+      "pageSize": "A4",
+      "fontPath": "",
+      "showLogo": false,
+      "logoPath": "",
+      "showQrCode": false,
+      "qrCodeUrl": "",
+      "primaryColor": "#1976D2",
+      "accentColor": "#F57C00",
+      "organizationName": "门特慢病跨院重复用药提醒系统"
+    }
+  },
+  "reminderCard": {
+    "detectionSource": "门特慢病重复用药检测系统",
+    "disclaimer": "本提醒卡仅供参考，不构成医疗建议。如有疑问，请咨询专业医生或药师。",
+    "showHospitalLogo": false,
+    "showQrCode": false
+  },
+  "api": {
+    "port": 3999,
+    "host": "0.0.0.0",
+    "cors": {
+      "enabled": true,
+      "origins": ["*"],
+      "methods": ["GET", "POST", "PUT", "DELETE"],
+      "allowedHeaders": ["Content-Type", "Authorization", "X-API-Key"]
+    },
+    "bodyParser": {
+      "jsonLimit": "10mb",
+      "urlEncodedLimit": "10mb"
+    },
+    "logging": {
+      "enabled": true,
+      "format": "combined"
+    },
+    "auth": {
+      "enabled": false,
+      "apiKeys": [],
+      "ipWhitelist": [],
+      "skipHealthCheck": true,
+      "skipOptions": true,
+      "apiKeyHeader": "X-API-Key",
+      "unauthorizedMessage": "未授权访问",
+      "logAuth": true
+    }
+  },
+  "push": {
+    "enabled": false,
+    "provider": "wechat",
+    "appId": "",
+    "appSecret": "",
+    "templateId": "",
+    "pushUrl": "",
+    "logDir": "logs/push",
+    "simulateDelay": true,
+    "simulateSuccessRate": 0.9
+  },
+  "logging": {
+    "level": "info",
+    "console": true,
+    "file": false,
+    "filePath": "logs/app.log",
+    "maxFileSize": 10485760,
+    "maxFiles": 5
+  },
+  "data": {
+    "prescriptionsPath": "data/sample-prescriptions.json",
+    "atcCodesPath": "data/drug-atc-codes.json",
+    "cacheEnabled": true
+  }
+}

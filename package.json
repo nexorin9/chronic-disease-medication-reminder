@@ -1,0 +1,55 @@
+{
+  "name": "chronic-disease-medication-reminder",
+  "version": "1.0.0",
+  "description": "门特慢病跨院重复用药提醒卡生成器 - 当门特/慢病患者跨院开药时，自动检测重复用药风险，生成用药重叠提醒卡",
+  "main": "dist/index.js",
+  "bin": {
+    "medication-reminder": "./dist/cli/index.js"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "cli": "node dist/cli/index.js",
+    "api": "node dist/api/server.js",
+    "api:dev": "ts-node src/api/server.ts",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "medication",
+    "reminder",
+    "duplicate-detection",
+    "healthcare",
+    "chronic-disease",
+    "prescription"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chalk": "^0.4.31",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.6.0",
+    "@types/pdfkit": "^0.17.6",
+    "@types/supertest": "^7.2.0",
+    "@types/xlsx": "^0.0.35",
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2",
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3",
+    "date-fns": "^4.1.0",
+    "express": "^5.2.1",
+    "pdfkit": "^0.18.0",
+    "xlsx": "^0.18.5"
+  }
+}

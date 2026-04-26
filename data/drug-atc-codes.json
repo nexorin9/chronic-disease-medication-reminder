@@ -1,0 +1,645 @@
+{
+  "description": "常见慢病药品ATC分类数据",
+  "drugs": [
+    {
+      "atcCode": "C08CA01",
+      "drugName": "氨氯地平",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C08 钙通道阻滞剂",
+      "atcLevel3": "C08C 选择性钙通道阻滞剂(主要具有血管作用)",
+      "atcLevel4": "C08CA 二氢吡啶衍生物",
+      "atcLevel5": "C08CA01 氨氯地平",
+      "pharmacologicalCategory": "钙通道阻滞剂-二氢吡啶类"
+    },
+    {
+      "atcCode": "C08CA02",
+      "drugName": "非洛地平",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C08 钙通道阻滞剂",
+      "atcLevel3": "C08C 选择性钙通道阻滞剂(主要具有血管作用)",
+      "atcLevel4": "C08CA 二氢吡啶衍生物",
+      "atcLevel5": "C08CA02 非洛地平",
+      "pharmacologicalCategory": "钙通道阻滞剂-二氢吡啶类"
+    },
+    {
+      "atcCode": "C08CA05",
+      "drugName": "硝苯地平",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C08 钙通道阻滞剂",
+      "atcLevel3": "C08C 选择性钙通道阻滞剂(主要具有血管作用)",
+      "atcLevel4": "C08CA 二氢吡啶衍生物",
+      "atcLevel5": "C08CA05 硝苯地平",
+      "pharmacologicalCategory": "钙通道阻滞剂-二氢吡啶类"
+    },
+    {
+      "atcCode": "A10BA02",
+      "drugName": "二甲双胍",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BA 双胍类",
+      "atcLevel5": "A10BA02 二甲双胍",
+      "pharmacologicalCategory": "双胍类降糖药"
+    },
+    {
+      "atcCode": "B01AC06",
+      "drugName": "阿司匹林",
+      "atcLevel1": "B 血液和造血器官",
+      "atcLevel2": "B01 抗血栓药",
+      "atcLevel3": "B01A 抗血栓药",
+      "atcLevel4": "B01AC 血小板凝聚抑制剂，除外肝素",
+      "atcLevel5": "B01AC06 阿司匹林",
+      "pharmacologicalCategory": "抗血小板药"
+    },
+    {
+      "atcCode": "B01AC04",
+      "drugName": "氯吡格雷",
+      "atcLevel1": "B 血液和造血器官",
+      "atcLevel2": "B01 抗血栓药",
+      "atcLevel3": "B01A 抗血栓药",
+      "atcLevel4": "B01AC 血小板凝聚抑制剂，除外肝素",
+      "atcLevel5": "B01AC04 氯吡格雷",
+      "pharmacologicalCategory": "抗血小板药"
+    },
+    {
+      "atcCode": "C10AA05",
+      "drugName": "阿托伐他汀",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C10 调节血清脂质药",
+      "atcLevel3": "C10A 调节血清脂质药",
+      "atcLevel4": "C10AA HMG-CoA还原酶抑制剂",
+      "atcLevel5": "C10AA05 阿托伐他汀",
+      "pharmacologicalCategory": "他汀类降脂药"
+    },
+    {
+      "atcCode": "C10AA07",
+      "drugName": "瑞舒伐他汀",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C10 调节血清脂质药",
+      "atcLevel3": "C10A 调节血清脂质药",
+      "atcLevel4": "C10AA HMG-CoA还原酶抑制剂",
+      "atcLevel5": "C10AA07 瑞舒伐他汀",
+      "pharmacologicalCategory": "他汀类降脂药"
+    },
+    {
+      "atcCode": "C10AA01",
+      "drugName": "辛伐他汀",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C10 调节血清脂质药",
+      "atcLevel3": "C10A 调节血清脂质药",
+      "atcLevel4": "C10AA HMG-CoA还原酶抑制剂",
+      "atcLevel5": "C10AA01 辛伐他汀",
+      "pharmacologicalCategory": "他汀类降脂药"
+    },
+    {
+      "atcCode": "C07AB02",
+      "drugName": "美托洛尔",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C07 β受体阻滞剂",
+      "atcLevel3": "C07A β受体阻滞剂",
+      "atcLevel4": "C07AB β受体阻滞剂，选择性",
+      "atcLevel5": "C07AB02 美托洛尔",
+      "pharmacologicalCategory": "β受体阻滞剂-选择性"
+    },
+    {
+      "atcCode": "C07AB07",
+      "drugName": "比索洛尔",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C07 β受体阻滞剂",
+      "atcLevel3": "C07A β受体阻滞剂",
+      "atcLevel4": "C07AB β受体阻滞剂，选择性",
+      "atcLevel5": "C07AB07 比索洛尔",
+      "pharmacologicalCategory": "β受体阻滞剂-选择性"
+    },
+    {
+      "atcCode": "A10BB12",
+      "drugName": "格列美脲",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BB 磺脲类",
+      "atcLevel5": "A10BB12 格列美脲",
+      "pharmacologicalCategory": "磺脲类降糖药"
+    },
+    {
+      "atcCode": "A10BB09",
+      "drugName": "格列齐特",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BB 磺脲类",
+      "atcLevel5": "A10BB09 格列齐特",
+      "pharmacologicalCategory": "磺脲类降糖药"
+    },
+    {
+      "atcCode": "A10BB07",
+      "drugName": "格列吡嗪",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BB 磺脲类",
+      "atcLevel5": "A10BB07 格列吡嗪",
+      "pharmacologicalCategory": "磺脲类降糖药"
+    },
+    {
+      "atcCode": "C09CA02",
+      "drugName": "缬沙坦",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09C 血管紧张素II受体拮抗剂，单方",
+      "atcLevel4": "C09CA 血管紧张素II受体拮抗剂，单方",
+      "atcLevel5": "C09CA02 缬沙坦",
+      "pharmacologicalCategory": "血管紧张素II受体拮抗剂(ARB)"
+    },
+    {
+      "atcCode": "C09CA03",
+      "drugName": "厄贝沙坦",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09C 血管紧张素II受体拮抗剂，单方",
+      "atcLevel4": "C09CA 血管紧张素II受体拮抗剂，单方",
+      "atcLevel5": "C09CA03 厄贝沙坦",
+      "pharmacologicalCategory": "血管紧张素II受体拮抗剂(ARB)"
+    },
+    {
+      "atcCode": "C09CA01",
+      "drugName": "氯沙坦",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09C 血管紧张素II受体拮抗剂，单方",
+      "atcLevel4": "C09CA 血管紧张素II受体拮抗剂，单方",
+      "atcLevel5": "C09CA01 氯沙坦",
+      "pharmacologicalCategory": "血管紧张素II受体拮抗剂(ARB)"
+    },
+    {
+      "atcCode": "R03AK06",
+      "drugName": "沙美特罗/氟替卡松",
+      "atcLevel1": "R 呼吸系统",
+      "atcLevel2": "R03 用于阻塞性气道疾病的药物",
+      "atcLevel3": "R03A 肾上腺素能药，吸入剂",
+      "atcLevel4": "R03AK 肾上腺素能药与糖皮质激素复方",
+      "atcLevel5": "R03AK06 沙美特罗/氟替卡松",
+      "pharmacologicalCategory": "长效β2激动剂+吸入糖皮质激素"
+    },
+    {
+      "atcCode": "A02BC01",
+      "drugName": "奥美拉唑",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A02 治疗胃酸相关疾病的药物",
+      "atcLevel3": "A02B 治疗消化性溃疡和胃食管反流病的药物",
+      "atcLevel4": "A02BC 质子泵抑制剂",
+      "atcLevel5": "A02BC01 奥美拉唑",
+      "pharmacologicalCategory": "质子泵抑制剂(PPI)"
+    },
+    {
+      "atcCode": "A02BC04",
+      "drugName": "雷贝拉唑",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A02 治疗胃酸相关疾病的药物",
+      "atcLevel3": "A02B 治疗消化性溃疡和胃食管反流病的药物",
+      "atcLevel4": "A02BC 质子泵抑制剂",
+      "atcLevel5": "A02BC04 雷贝拉唑",
+      "pharmacologicalCategory": "质子泵抑制剂(PPI)"
+    },
+    {
+      "atcCode": "H03AA01",
+      "drugName": "左甲状腺素",
+      "atcLevel1": "H 激素类制剂(不含性激素和胰岛素)",
+      "atcLevel2": "H03 甲状腺治疗药",
+      "atcLevel3": "H03A 甲状腺制剂",
+      "atcLevel4": "H03AA 甲状腺激素",
+      "atcLevel5": "H03AA01 左甲状腺素",
+      "pharmacologicalCategory": "甲状腺激素"
+    },
+    {
+      "atcCode": "A10BF01",
+      "drugName": "阿卡波糖",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BF α-葡萄糖苷酶抑制剂",
+      "atcLevel5": "A10BF01 阿卡波糖",
+      "pharmacologicalCategory": "α-葡萄糖苷酶抑制剂"
+    },
+    {
+      "atcCode": "C09AA04",
+      "drugName": "培哚普利",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09A 血管紧张素转换酶抑制剂，单方",
+      "atcLevel4": "C09AA 血管紧张素转换酶抑制剂，单方",
+      "atcLevel5": "C09AA04 培哚普利",
+      "pharmacologicalCategory": "血管紧张素转换酶抑制剂(ACEI)"
+    },
+    {
+      "atcCode": "C09AA09",
+      "drugName": "福辛普利",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09A 血管紧张素转换酶抑制剂，单方",
+      "atcLevel4": "C09AA 血管紧张素转换酶抑制剂，单方",
+      "atcLevel5": "C09AA09 福辛普利",
+      "pharmacologicalCategory": "血管紧张素转换酶抑制剂(ACEI)"
+    },
+    {
+      "atcCode": "C09AA01",
+      "drugName": "卡托普利",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09A 血管紧张素转换酶抑制剂，单方",
+      "atcLevel4": "C09AA 血管紧张素转换酶抑制剂，单方",
+      "atcLevel5": "C09AA01 卡托普利",
+      "pharmacologicalCategory": "血管紧张素转换酶抑制剂(ACEI)"
+    },
+    {
+      "atcCode": "C09AA02",
+      "drugName": "依那普利",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C09 作用于肾素-血管紧张素系统的药物",
+      "atcLevel3": "C09A 血管紧张素转换酶抑制剂，单方",
+      "atcLevel4": "C09AA 血管紧张素转换酶抑制剂，单方",
+      "atcLevel5": "C09AA02 依那普利",
+      "pharmacologicalCategory": "血管紧张素转换酶抑制剂(ACEI)"
+    },
+    {
+      "atcCode": "A10AB01",
+      "drugName": "胰岛素(人)",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10A 胰岛素及其类似物",
+      "atcLevel4": "A10AB 胰岛素(中效)",
+      "atcLevel5": "A10AB01 胰岛素(人)",
+      "pharmacologicalCategory": "中效胰岛素"
+    },
+    {
+      "atcCode": "A10AB04",
+      "drugName": "门冬胰岛素",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10A 胰岛素及其类似物",
+      "atcLevel4": "A10AB 胰岛素(中效)",
+      "atcLevel5": "A10AB04 门冬胰岛素",
+      "pharmacologicalCategory": "速效胰岛素类似物"
+    },
+    {
+      "atcCode": "C03CA01",
+      "drugName": "呋塞米",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C03 利尿剂",
+      "atcLevel3": "C03C 袢利尿剂",
+      "atcLevel4": "C03CA 磺胺类单方",
+      "atcLevel5": "C03CA01 呋塞米",
+      "pharmacologicalCategory": "袢利尿剂"
+    },
+    {
+      "atcCode": "C03DA01",
+      "drugName": "螺内酯",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C03 利尿剂",
+      "atcLevel3": "C03D 保钾利尿剂",
+      "atcLevel4": "C03DA 醛固酮受体拮抗剂",
+      "atcLevel5": "C03DA01 螺内酯",
+      "pharmacologicalCategory": "保钾利尿剂-醛固酮拮抗剂"
+    },
+    {
+      "atcCode": "C03AA03",
+      "drugName": "氢氯噻嗪",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C03 利尿剂",
+      "atcLevel3": "C03A 噻嗪类利尿剂，单方",
+      "atcLevel4": "C03AA 噻嗪类，单方",
+      "atcLevel5": "C03AA03 氢氯噻嗪",
+      "pharmacologicalCategory": "噻嗪类利尿剂"
+    },
+    {
+      "atcCode": "B01AA04",
+      "drugName": "华法林",
+      "atcLevel1": "B 血液和造血器官",
+      "atcLevel2": "B01 抗血栓药",
+      "atcLevel3": "B01A 抗血栓药",
+      "atcLevel4": "B01AA 维生素K拮抗剂",
+      "atcLevel5": "B01AA04 华法林",
+      "pharmacologicalCategory": "抗凝药-维生素K拮抗剂"
+    },
+    {
+      "atcCode": "B01AF01",
+      "drugName": "利伐沙班",
+      "atcLevel1": "B 血液和造血器官",
+      "atcLevel2": "B01 抗血栓药",
+      "atcLevel3": "B01A 抗血栓药",
+      "atcLevel4": "B01AF 直接凝血酶因子Xa抑制剂",
+      "atcLevel5": "B01AF01 利伐沙班",
+      "pharmacologicalCategory": "新型口服抗凝药(NOAC)"
+    },
+    {
+      "atcCode": "B01AF02",
+      "drugName": "阿哌沙班",
+      "atcLevel1": "B 血液和造血器官",
+      "atcLevel2": "B01 抗血栓药",
+      "atcLevel3": "B01A 抗血栓药",
+      "atcLevel4": "B01AF 直接凝血酶因子Xa抑制剂",
+      "atcLevel5": "B01AF02 阿哌沙班",
+      "pharmacologicalCategory": "新型口服抗凝药(NOAC)"
+    },
+    {
+      "atcCode": "C01DA02",
+      "drugName": "硝酸甘油",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C01 心脏治疗药",
+      "atcLevel3": "C01D 用于心脏疾病的血管扩张药",
+      "atcLevel4": "C01DA 有机硝酸酯类",
+      "atcLevel5": "C01DA02 硝酸甘油",
+      "pharmacologicalCategory": "硝酸酯类抗心绞痛药"
+    },
+    {
+      "atcCode": "C01DA14",
+      "drugName": "单硝酸异山梨酯",
+      "atcLevel1": "C 心血管系统",
+      "atcLevel2": "C01 心脏治疗药",
+      "atcLevel3": "C01D 用于心脏疾病的血管扩张药",
+      "atcLevel4": "C01DA 有机硝酸酯类",
+      "atcLevel5": "C01DA14 单硝酸异山梨酯",
+      "pharmacologicalCategory": "硝酸酯类抗心绞痛药"
+    },
+    {
+      "atcCode": "A10BH01",
+      "drugName": "西格列汀",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BH 二肽基肽酶4(DPP-4)抑制剂",
+      "atcLevel5": "A10BH01 西格列汀",
+      "pharmacologicalCategory": "DPP-4抑制剂"
+    },
+    {
+      "atcCode": "A10BH05",
+      "drugName": "利格列汀",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BH 二肽基肽酶4(DPP-4)抑制剂",
+      "atcLevel5": "A10BH05 利格列汀",
+      "pharmacologicalCategory": "DPP-4抑制剂"
+    },
+    {
+      "atcCode": "A10BK01",
+      "drugName": "达格列净",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BK 钠-葡萄糖协同转运蛋白2(SGLT2)抑制剂",
+      "atcLevel5": "A10BK01 达格列净",
+      "pharmacologicalCategory": "SGLT2抑制剂"
+    },
+    {
+      "atcCode": "A10BK03",
+      "drugName": "恩格列净",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BK 钠-葡萄糖协同转运蛋白2(SGLT2)抑制剂",
+      "atcLevel5": "A10BK03 恩格列净",
+      "pharmacologicalCategory": "SGLT2抑制剂"
+    },
+    {
+      "atcCode": "A10BJ02",
+      "drugName": "利拉鲁肽",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BJ 胰高血糖素样肽-1(GLP-1)类似物",
+      "atcLevel5": "A10BJ02 利拉鲁肽",
+      "pharmacologicalCategory": "GLP-1受体激动剂"
+    },
+    {
+      "atcCode": "A10BJ04",
+      "drugName": "司美格鲁肽",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10B 口服降血糖药",
+      "atcLevel4": "A10BJ 胰高血糖素样肽-1(GLP-1)类似物",
+      "atcLevel5": "A10BJ04 司美格鲁肽",
+      "pharmacologicalCategory": "GLP-1受体激动剂"
+    },
+    {
+      "atcCode": "R03AC02",
+      "drugName": "沙丁胺醇",
+      "atcLevel1": "R 呼吸系统",
+      "atcLevel2": "R03 用于阻塞性气道疾病的药物",
+      "atcLevel3": "R03A 肾上腺素能药，吸入剂",
+      "atcLevel4": "R03AC 选择性β2-肾上腺素能受体激动剂",
+      "atcLevel5": "R03AC02 沙丁胺醇",
+      "pharmacologicalCategory": "短效β2激动剂(SABA)"
+    },
+    {
+      "atcCode": "R03AC13",
+      "drugName": "福莫特罗",
+      "atcLevel1": "R 呼吸系统",
+      "atcLevel2": "R03 用于阻塞性气道疾病的药物",
+      "atcLevel3": "R03A 肾上腺素能药，吸入剂",
+      "atcLevel4": "R03AC 选择性β2-肾上腺素能受体激动剂",
+      "atcLevel5": "R03AC13 福莫特罗",
+      "pharmacologicalCategory": "长效β2激动剂(LABA)"
+    },
+    {
+      "atcCode": "R03BA02",
+      "drugName": "布地奈德",
+      "atcLevel1": "R 呼吸系统",
+      "atcLevel2": "R03 用于阻塞性气道疾病的药物",
+      "atcLevel3": "R03B 其他用于阻塞性气道疾病的药物，吸入剂",
+      "atcLevel4": "R03BA 糖皮质激素",
+      "atcLevel5": "R03BA02 布地奈德",
+      "pharmacologicalCategory": "吸入糖皮质激素(ICS)"
+    },
+    {
+      "atcCode": "R03BA05",
+      "drugName": "氟替卡松",
+      "atcLevel1": "R 呼吸系统",
+      "atcLevel2": "R03 用于阻塞性气道疾病的药物",
+      "atcLevel3": "R03B 其他用于阻塞性气道疾病的药物，吸入剂",
+      "atcLevel4": "R03BA 糖皮质激素",
+      "atcLevel5": "R03BA05 氟替卡松",
+      "pharmacologicalCategory": "吸入糖皮质激素(ICS)"
+    },
+    {
+      "atcCode": "N02BA01",
+      "drugName": "阿司匹林(解热镇痛)",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N02 镇痛药",
+      "atcLevel3": "N02B 其他镇痛药和解热药",
+      "atcLevel4": "N02BA 水杨酸及其衍生物",
+      "atcLevel5": "N02BA01 阿司匹林",
+      "pharmacologicalCategory": "解热镇痛药-水杨酸类"
+    },
+    {
+      "atcCode": "N02BE01",
+      "drugName": "对乙酰氨基酚",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N02 镇痛药",
+      "atcLevel3": "N02B 其他镇痛药和解热药",
+      "atcLevel4": "N02BE 苯胺类",
+      "atcLevel5": "N02BE01 对乙酰氨基酚",
+      "pharmacologicalCategory": "解热镇痛药-苯胺类"
+    },
+    {
+      "atcCode": "M01AB01",
+      "drugName": "双氯芬酸",
+      "atcLevel1": "M 肌肉骨骼系统",
+      "atcLevel2": "M01 抗炎和抗风湿药",
+      "atcLevel3": "M01A 抗炎和抗风湿药，非甾体类",
+      "atcLevel4": "M01AB 乙酸衍生物及相关物质",
+      "atcLevel5": "M01AB01 双氯芬酸",
+      "pharmacologicalCategory": "非甾体抗炎药(NSAID)"
+    },
+    {
+      "atcCode": "M01AC01",
+      "drugName": "吡罗昔康",
+      "atcLevel1": "M 肌肉骨骼系统",
+      "atcLevel2": "M01 抗炎和抗风湿药",
+      "atcLevel3": "M01A 抗炎和抗风湿药，非甾体类",
+      "atcLevel4": "M01AC 昔康类衍生物",
+      "atcLevel5": "M01AC01 吡罗昔康",
+      "pharmacologicalCategory": "非甾体抗炎药(NSAID)"
+    },
+    {
+      "atcCode": "M01AE01",
+      "drugName": "布洛芬",
+      "atcLevel1": "M 肌肉骨骼系统",
+      "atcLevel2": "M01 抗炎和抗风湿药",
+      "atcLevel3": "M01A 抗炎和抗风湿药，非甾体类",
+      "atcLevel4": "M01AE 丙酸衍生物",
+      "atcLevel5": "M01AE01 布洛芬",
+      "pharmacologicalCategory": "非甾体抗炎药(NSAID)"
+    },
+    {
+      "atcCode": "N05BA01",
+      "drugName": "地西泮",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N05 精神抑制药",
+      "atcLevel3": "N05B 抗焦虑药",
+      "atcLevel4": "N05BA 苯二氮卓类衍生物",
+      "atcLevel5": "N05BA01 地西泮",
+      "pharmacologicalCategory": "苯二氮卓类抗焦虑药"
+    },
+    {
+      "atcCode": "N05CF01",
+      "drugName": "唑吡坦",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N05 精神抑制药",
+      "atcLevel3": "N05C 催眠药和镇静药",
+      "atcLevel4": "N05CF 苯二氮卓相关药物",
+      "atcLevel5": "N05CF01 唑吡坦",
+      "pharmacologicalCategory": "非苯二氮卓类催眠药"
+    },
+    {
+      "atcCode": "N06AB03",
+      "drugName": "氟西汀",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N06 精神兴奋药",
+      "atcLevel3": "N06A 抗抑郁药",
+      "atcLevel4": "N06AB 选择性5-羟色胺再摄取抑制剂",
+      "atcLevel5": "N06AB03 氟西汀",
+      "pharmacologicalCategory": "SSRI类抗抑郁药"
+    },
+    {
+      "atcCode": "N06AB04",
+      "drugName": "帕罗西汀",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N06 精神兴奋药",
+      "atcLevel3": "N06A 抗抑郁药",
+      "atcLevel4": "N06AB 选择性5-羟色胺再摄取抑制剂",
+      "atcLevel5": "N06AB04 帕罗西汀",
+      "pharmacologicalCategory": "SSRI类抗抑郁药"
+    },
+    {
+      "atcCode": "N06AX16",
+      "drugName": "文拉法辛",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N06 精神兴奋药",
+      "atcLevel3": "N06A 抗抑郁药",
+      "atcLevel4": "N06AX 其他抗抑郁药",
+      "atcLevel5": "N06AX16 文拉法辛",
+      "pharmacologicalCategory": "SNRI类抗抑郁药"
+    },
+    {
+      "atcCode": "N03AE01",
+      "drugName": "氯硝西泮",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N03 抗癫痫药",
+      "atcLevel3": "N03A 抗癫痫药",
+      "atcLevel4": "N03AE 苯二氮卓衍生物",
+      "atcLevel5": "N03AE01 氯硝西泮",
+      "pharmacologicalCategory": "苯二氮卓类抗癫痫药"
+    },
+    {
+      "atcCode": "N03AF01",
+      "drugName": "卡马西平",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N03 抗癫痫药",
+      "atcLevel3": "N03A 抗癫痫药",
+      "atcLevel4": "N03AF 羧酰胺衍生物",
+      "atcLevel5": "N03AF01 卡马西平",
+      "pharmacologicalCategory": "抗癫痫药-羧酰胺类"
+    },
+    {
+      "atcCode": "N03AG01",
+      "drugName": "丙戊酸",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N03 抗癫痫药",
+      "atcLevel3": "N03A 抗癫痫药",
+      "atcLevel4": "N03AG 脂肪酸衍生物",
+      "atcLevel5": "N03AG01 丙戊酸",
+      "pharmacologicalCategory": "抗癫痫药-脂肪酸衍生物"
+    },
+    {
+      "atcCode": "N03AX11",
+      "drugName": "托吡酯",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N03 抗癫痫药",
+      "atcLevel3": "N03A 抗癫痫药",
+      "atcLevel4": "N03AX 其他抗癫痫药",
+      "atcLevel5": "N03AX11 托吡酯",
+      "pharmacologicalCategory": "抗癫痫药-其他类"
+    },
+    {
+      "atcCode": "N04AA01",
+      "drugName": "苯海索",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N04 抗帕金森药",
+      "atcLevel3": "N04A 抗胆碱能抗帕金森药",
+      "atcLevel4": "N04AA 叔胺类",
+      "atcLevel5": "N04AA01 苯海索",
+      "pharmacologicalCategory": "抗胆碱能抗帕金森药"
+    },
+    {
+      "atcCode": "N04BA01",
+      "drugName": "左旋多巴",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N04 抗帕金森药",
+      "atcLevel3": "N04B 多巴胺能药",
+      "atcLevel4": "N04BA 多巴胺前体",
+      "atcLevel5": "N04BA01 左旋多巴",
+      "pharmacologicalCategory": "多巴胺前体抗帕金森药"
+    },
+    {
+      "atcCode": "N04BC01",
+      "drugName": "普拉克索",
+      "atcLevel1": "N 神经系统",
+      "atcLevel2": "N04 抗帕金森药",
+      "atcLevel3": "N04B 多巴胺能药",
+      "atcLevel4": "N04BC 多巴胺受体激动剂",
+      "atcLevel5": "N04BC01 普拉克索",
+      "pharmacologicalCategory": "多巴胺受体激动剂"
+    },
+    {
+      "atcCode": "A10AD05",
+      "drugName": "胰岛素(预混)",
+      "atcLevel1": "A 消化道和代谢",
+      "atcLevel2": "A10 糖尿病用药",
+      "atcLevel3": "A10A 胰岛素及其类似物",
+      "atcLevel4": "A10AD 胰岛素(预混)",
+      "atcLevel5": "A10AD05 胰岛素(预混)",
+      "pharmacologicalCategory": "预混胰岛素"
+    }
+  ]
+}

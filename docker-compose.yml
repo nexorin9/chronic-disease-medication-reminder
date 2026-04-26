@@ -1,0 +1,70 @@
+version: '3.8'
+
+services:
+  # API 服务
+  medication-reminder-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: medication-reminder-api
+    restart: unless-stopped
+    ports:
+      - "${API_PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - API_PORT=3000
+      - API_HOST=0.0.0.0
+      - TIME_WINDOW_DAYS=${TIME_WINDOW_DAYS:-30}
+      - ATC_MATCH_LEVEL=${ATC_MATCH_LEVEL:-4}
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+      - LOG_FILE_ENABLED=${LOG_FILE_ENABLED:-true}
+    volumes:
+      # 持久化输出目录
+      - ./output:/app/output
+      # 持久化日志目录
+      - ./logs:/app/logs
+      # 可选：挂载自定义配置
+      # - ./config/local.json:/app/config/local.json:ro
+      # 可选：挂载自定义数据
+      # - ./data:/app/data:ro
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', (r) => process.exit(r.statusCode === 200 ? 0 : 1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - medication-reminder-network
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # CLI 服务（用于一次性任务）
+  medication-reminder-cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: medication-reminder-cli
+    profiles:
+      - cli
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output
+    working_dir: /app
+    entrypoint: ["node", "dist/cli/index.js"]
+    networks:
+      - medication-reminder-network
+
+networks:
+  medication-reminder-network:
+    driver: bridge
+
+volumes:
+  output-data:
+  log-data:

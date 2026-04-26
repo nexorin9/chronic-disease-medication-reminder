@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+coverage/
+.nyc_output/
+
+# Data (runtime generated)
+data/*.json
+!data/sample-*.json
+!data/drug-*.json
+
+# Temp
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Score (round metadata)
+score.json
+
+# Fonts (large files, download separately)
+assets/fonts/*.ttf
+assets/fonts/*.otf
+assets/fonts/*.woff
+assets/fonts/*.woff2
+!assets/fonts/README.md
+
+# Output
+output/
+test-output/
+
+# Docker
+.docker/
