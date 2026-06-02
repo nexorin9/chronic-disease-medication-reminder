@@ -2,7 +2,7 @@
 # 多阶段构建：构建阶段 + 运行阶段
 
 # ==================== 构建阶段 ====================
-FROM node:20-alpine AS builder
+FROM node:26-alpine AS builder
 
 WORKDIR /app
 
@@ -23,7 +23,7 @@ COPY data/ ./data/
 RUN npm run build
 
 # ==================== 运行阶段 ====================
-FROM node:20-alpine AS runtime
+FROM node:26-alpine AS runtime
 
 WORKDIR /app
 
